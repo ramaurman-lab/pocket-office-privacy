@@ -23,8 +23,8 @@
 <a href="mailto:info@urman.kz">info@urman.kz</a>.</p>
 
 <p><b>In short:</b> Pocket Office works with your documents on your phone.
-We do not collect your documents, show ads, use analytics, or run servers of
-our own — none of your data reaches us.</p>
+We do not collect your documents, show ads or use analytics. The only thing we
+store outside your phone is a mark that the free trial has been used (section 4).</p>
 
 <h2>1. Documents and files</h2>
 <p>With your permission (“All files access”), the app lists the documents on
@@ -43,12 +43,18 @@ on your phone.</p>
 
 <h2>4. Google account</h2>
 <p>Signing in with Google is needed for the free trial and the subscription.
-The app receives your email address; it stays on your phone and is not sent to
-us. On your phone the app keeps your email address, the start date of your trial,
-the date of the last subscription check, and whether you have had a subscription.
-In your Google Drive, in a hidden app folder that only Pocket Office can see, the
-app keeps an empty file that marks either the start of your trial (its creation
-date) or that you subscribed without a trial. The app has access only to this folder, not to your files in Google Drive.</p>
+The app receives your email address and your Google account number; they stay on
+your phone. On your phone the app also keeps the start date of your trial, the
+date of the last subscription check, and whether you have had a subscription.
+The app does not ask for access to your Google Drive, mail or contacts.</p>
+<p>The free trial is given once per account and once per phone. To check this, the
+app stores two marks in our database (Google Firebase, servers in Frankfurt,
+Germany): one for the account and one for the phone. A mark contains only an
+irreversible code (SHA-256) of the Google account number or of the Android device
+identifier, the date it was created, and whether the trial was replaced by a
+subscription. Your name, email address and documents are not sent there. The marks
+are used only to prevent repeated free trials and are sent over an encrypted
+connection.</p>
 <p>Pocket Office's use of information received from Google APIs adheres to the
 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google
 API Services User Data Policy</a>, including the Limited Use requirements.</p>
@@ -58,15 +64,17 @@ API Services User Data Policy</a>, including the Limited Use requirements.</p>
 details; we do not have access to them.</p>
 
 <h2>6. What we do not do</h2>
-<p>No ads, no analytics, no selling or sharing of your data with third parties,
-no servers of our own.</p>
+<p>No ads, no analytics, no selling of your data and no sharing it with third
+parties. Google stores the trial marks for us as a hosting provider.</p>
 
 <h2>7. Keeping and deleting data</h2>
 <p>Data on your phone is deleted when you uninstall the app. You can remove the
 app's access to your Google account at
 <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
-You can delete the app's hidden folder in your Google Drive settings, or write to
-us and we will help.</p>
+The trial marks are kept while the app is offered, so that the trial cannot be
+taken again. To ask us to delete them, write to
+<a href="mailto:info@urman.kz">info@urman.kz</a>: the marks contain no name or email
+address, so we will tell you how to find yours.</p>
 
 <h2>8. Changes</h2>
 <p>A new version of this policy is published on this page with its effective date.</p>
@@ -84,8 +92,9 @@ us and we will help.</p>
 <a href="mailto:info@urman.kz">info@urman.kz</a>.</p>
 
 <p><b>Коротко:</b> Pocket Office работает с вашими документами на самом
-телефоне. Мы не собираем ваши документы, не показываем рекламу, не используем
-аналитику и не держим своих серверов — ваши данные к нам не попадают.</p>
+телефоне. Мы не собираем ваши документы, не показываем рекламу и не используем
+аналитику. Вне телефона мы храним только отметку о том, что бесплатный период
+уже использован (раздел 4).</p>
 
 <h2>1. Документы и файлы</h2>
 <p>С вашего разрешения («Доступ ко всем файлам») приложение показывает список
@@ -105,13 +114,17 @@ Wi-Fi или через службу печати Android. Выбранный п
 
 <h2>4. Аккаунт Google</h2>
 <p>Вход через Google нужен для бесплатного пробного периода и подписки. Приложение
-получает адрес вашей почты; он остаётся на телефоне и к нам не попадает. На
-телефоне приложение хранит почту, дату начала пробного периода, дату последней
-проверки подписки и отметку, была ли у вас подписка. На вашем Google Диске, в
-скрытой папке приложения, которую видит только Pocket Office, хранится
-пустой файл-отметка: о начале пробного периода (это дата его создания) или о том,
-что подписка оформлена без пробного. Приложение видит только
-эту папку, а не ваши файлы на Диске.</p>
+получает адрес вашей почты и номер аккаунта Google; они остаются на телефоне. На
+телефоне приложение хранит также дату начала пробного периода, дату последней
+проверки подписки и отметку, была ли у вас подписка. Доступа к вашему Google
+Диску, почте и контактам приложение не просит.</p>
+<p>Бесплатный период даётся один раз на аккаунт и один раз на телефон. Чтобы это
+проверить, приложение хранит в нашей базе (Google Firebase, серверы во Франкфурте,
+Германия) две отметки: об аккаунте и о телефоне. В отметке — только необратимый
+код (SHA-256) номера аккаунта Google или идентификатора устройства Android, дата
+её создания и признак, что вместо пробного оформлена подписка. Имя, почта и
+документы туда не отправляются. Отметки нужны только затем, чтобы бесплатный
+период не брали повторно, и передаются по зашифрованному соединению.</p>
 <p>Данные, полученные через API Google, используются в соответствии с
 <a href="https://developers.google.com/terms/api-services-user-data-policy">Правилами
 использования пользовательских данных сервисов Google API</a>, включая требования
@@ -123,14 +136,16 @@ Wi-Fi или через службу печати Android. Выбранный п
 
 <h2>6. Чего мы не делаем</h2>
 <p>Нет рекламы, нет аналитики, мы не продаём и не передаём ваши данные третьим
-лицам, у нас нет своих серверов.</p>
+лицам. Отметки о бесплатном периоде хранит для нас Google как хостинг.</p>
 
 <h2>7. Хранение и удаление</h2>
 <p>Данные на телефоне удаляются вместе с приложением. Отозвать доступ приложения
 к аккаунту Google можно на странице
 <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
-Скрытую папку приложения можно удалить в настройках Google Диска или написать
-нам — поможем.</p>
+Отметки о бесплатном периоде хранятся, пока приложение работает, чтобы его нельзя
+было взять снова. Чтобы удалить их, напишите на
+<a href="mailto:info@urman.kz">info@urman.kz</a>: имени и почты в отметках нет,
+поэтому мы подскажем, как найти вашу.</p>
 
 <h2>8. Изменения</h2>
 <p>Новая редакция политики публикуется на этой странице с датой начала действия.</p>
